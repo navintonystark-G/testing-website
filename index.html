@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        h1 {
+            color: #38bdf8;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 10px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>My First Website 🚀</h1>
+    <p>Created using GitHub and Vercel</p>
+
+    <button onclick="testWebsite()">Click Me</button>
+
+    <p id="result"></p>
+
+    <script>
+        function testWebsite() {
+            document.getElementById("result").innerText =
+                "Congratulations! Your website is working!";
+        }
+    </script>
+
+</body>
+</html>
